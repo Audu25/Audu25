@@ -1,12 +1,30 @@
 # Hi, I'm Ufedo Audu 👋
 
-**Senior Platform Engineer** based in the United Kingdom, focused on building reliable and scalable cloud platforms. I work across the full infrastructure lifecycle from provisioning AWS environments with Terraform to deploying containerised services on Kubernetes, building CI/CD pipelines, and implementing observability that actually tells you something useful.
+Forward deployed engineer based in the UK. I work closely with customers to understand their real problems, then build the solution and get it running in production.
 
-I also serve as an **incident commander** leading live response sessions, coordinating fixes under pressure, and running postmortems focused on root cause analysis rather than blame.
+I can take a project the whole way: provisioning AWS environments with Terraform, deploying containerised services on Kubernetes, building CI/CD pipelines, and setting up monitoring that actually tells you something useful.
 
+I've also been an incident commander, leading live response, coordinating fixes under pressure, and running blameless postmortems focused on root cause.
+
+**What I'm building now**
+- [Telecom Ticket Triage Agent](https://github.com/audu25/telecom-ticket-triage-agent): an AI agent that sorts support tickets, flags outages as urgent, and hands unsure cases to a person. Built as a full FDE engagement, from customer discovery to a working demo.
 ---
-
 ## 🛠️ Tech Stack
+
+**AI & Data**
+
+![pandas](https://img.shields.io/badge/pandas-150458?style=flat-square&logo=pandas&logoColor=white)
+![scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white)
+![Hugging Face](https://img.shields.io/badge/Hugging_Face-FFD21E?style=flat-square&logo=huggingface&logoColor=black)
+![Claude API](https://img.shields.io/badge/Claude_API-D97757?style=flat-square&logo=claude&logoColor=white)
+![Jupyter](https://img.shields.io/badge/Jupyter-F37626?style=flat-square&logo=jupyter&logoColor=white)
+
+**Apps & APIs**
+
+![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?style=flat-square&logo=streamlit&logoColor=white)
+![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white)
+![Postman](https://img.shields.io/badge/Postman-FF6C37?style=flat-square&logo=postman&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
 
 **Cloud & Infrastructure**
 
@@ -32,9 +50,14 @@ I also serve as an **incident commander** leading live response sessions, coordi
 **Languages & Tools**
 
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![SQL](https://img.shields.io/badge/SQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
 ![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black)
 ![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
 ![Bash](https://img.shields.io/badge/Bash-4EAA25?style=flat-square&logo=gnubash&logoColor=white)
+
+**Customer Work**
+
+Discovery and scoping · Rapid prototyping · Customer demos · Incident command · Blameless postmortems
 
 ---
 
