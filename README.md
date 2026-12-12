@@ -38,29 +38,6 @@ I also serve as an **incident commander** leading live response sessions, coordi
 
 ---
 
-## 🚀 Featured Projects
-
-### 🏥 [emr-api](https://github.com/Audu25/emr-api)
-Electronic Medical Records API containerised with Docker, deployed to Kubernetes, and monitored with Prometheus. Built to practice how real healthcare applications are packaged, observed, and maintained in production.
-`Python` · `Docker` · `Kubernetes` · `Prometheus` · `Grafana`
-
----
-
-### 🌐 [hello-world-devops](https://github.com/Audu25/hello-world-devops)
-End-to-end CI/CD pipeline simulating a production microservice deployment. GitHub Actions builds and pushes a Docker image to Amazon ECR, Terraform provisions the EKS cluster, and Helm deploys the app. Includes failure simulation for demonstrating CI/CD recovery.
-`Terraform` · `EKS` · `GitHub Actions` · `Helm` · `ECR`
-
----
-
-### 📊 [grafana-dashboard](https://github.com/Audu25/grafana-dashboard)
-Grafana dashboard configuration for Node Exporter metrics — infrastructure visibility for CPU, memory, disk, and network at a glance.
-`Grafana` · `Prometheus` · `Node Exporter`
-
----
-
-### 🗄️ [SRE_project_sketch](https://github.com/Audu25/SRE_project_sketch)
-AWS RDS PostgreSQL provisioning with Python and Boto3, with CRUD operations via psycopg2. A focused SRE exercise in database infrastructure automation.
-`Python` · `AWS RDS` · `Boto3` · `PostgreSQL`
 
 ---
 
